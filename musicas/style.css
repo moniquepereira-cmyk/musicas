@@ -1,0 +1,63 @@
+.card-Wasteland 
+{
+background-color: rgba(255, 6, 6, 0.226);
+color: black;
+width: 350px;
+margin: 50px auto;
+padding: 20px ;
+border: 5px solid rgb(87, 7, 7);
+}
+
+.card-Wasteland img
+{
+    width: 100%;
+}
+
+.conteudo
+{
+    padding:10px ;  
+}
+
+.botao
+{
+background-color: black;
+color: aliceblue;
+padding: 10px;
+text-decoration: none;
+font-weight: bold;
+border-radius: 8px;
+display: block;
+text-align: center;
+}
+
+header
+{
+text-align: center;
+}
+
+*{
+    margin: 0%;
+padding: 0%;
+box-sizing: border-box;
+}
+
+.vitrine
+{
+gap: 20px;
+justify-content: center;
+padding: 40px;
+display: flex;
+}
+
+.vitrine
+{
+    flex-wrap: wrap;
+}
+
+.vitrine
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
